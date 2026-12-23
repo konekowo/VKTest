@@ -1,6 +1,9 @@
-#include <iostream>
+#include "main.h"
+
+#include "spdlog/spdlog.h"
 
 int main() {
-    std::cout << "Hello World!" << std::endl;
+    spdlog::logger logger("VKTest", LOGGER_SINK);
+
     return 0;
 }
