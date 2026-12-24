@@ -10,6 +10,8 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_executable(VKTest
         src/main.cpp
         src/main.h
+        src/HelloTriangleApplication.cpp
+        src/HelloTriangleApplication.h
 )
 
 find_package(Vulkan REQUIRED)
